@@ -1,283 +1,128 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aryan Sanoj Raj | CS Student @ UTD</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;500;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aryan Sanoj Raj’s software projects, research and experience at UT Dallas.">
+  <title>Aryan Sanoj Raj · Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="Script.js" defer></script>
 </head>
 <body>
+<div class="atmosphere" aria-hidden="true">
+  <div class="ambient-wash ambient-wash-teal"></div>
+  <div class="ambient-wash ambient-wash-gold"></div>
+  <div class="ambient-wash ambient-wash-violet"></div>
+  <canvas id="water-canvas"></canvas>
+</div>
+<div class="custom-cursor" aria-hidden="true"><span class="cursor-ring"></span><span class="cursor-dot"></span></div>
+<a class="skip" href="#projects">Skip to projects</a>
+<header><nav aria-label="Main navigation"><a class="wordmark" href="#home">ASR<span></span></a><div class="nav-links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></div></nav></header>
+<main>
+<section class="landing" id="home" aria-labelledby="name">
+  <div class="painting"><div class="light" aria-hidden="true"></div><div class="intro"><h1 id="name">Aryan <em>Sanoj Raj</em></h1><p>CS student at UT Dallas.<br>Software Engineer.</p><a class="jump" href="#projects">View projects <span aria-hidden="true">↓</span></a></div></div>
+  <div class="film-edge"><span>Claude Monet · Water Lilies, 1906</span><button type="button" id="effects" hidden aria-pressed="false">Pause effects</button></div>
+</section>
+<section class="gallery" id="projects" aria-labelledby="projects-heading">
+  <h2 id="projects-heading">Projects</h2>
+  <div class="grid lead-projects">
+    <article class="frame large" data-exposure>
+      <div class="art signal" aria-hidden="true"><div class="wave-bars"><i style="--bar:32%"></i><i style="--bar:31%"></i><i style="--bar:35%"></i><i style="--bar:37%"></i><i style="--bar:32%"></i><i style="--bar:25%"></i><i style="--bar:28%"></i><i style="--bar:40%"></i><i style="--bar:46%"></i><i style="--bar:49%"></i><i style="--bar:44%"></i><i style="--bar:48%"></i><i style="--bar:51%"></i><i style="--bar:58%"></i><i style="--bar:53%"></i><i style="--bar:46%"></i><i style="--bar:44%"></i><i style="--bar:42%"></i><i style="--bar:38%"></i><i style="--bar:35%"></i><i style="--bar:28%"></i><i style="--bar:25%"></i><i style="--bar:26%"></i><i style="--bar:18%"></i><i style="--bar:21%"></i><i style="--bar:25%"></i><i style="--bar:32%"></i><i style="--bar:39%"></i><i style="--bar:42%"></i><i style="--bar:45%"></i><i style="--bar:47%"></i><i style="--bar:41%"></i><i style="--bar:34%"></i><i style="--bar:32%"></i><i style="--bar:35%"></i><i style="--bar:39%"></i></div></div>
+      <div class="caption"><h3>SleepGuard</h3><p>We tested whether bedtime heart-rate data helped predict overnight blood sugar lows across 99 nights.</p><div class="links"><a href="https://github.com/acm-research-f26/SleepGuard">Research code <span aria-hidden="true">↗</span></a></div></div>
+    </article>
+    <article class="frame large" data-exposure>
+      <div class="art tickets" aria-hidden="true"><div class="ticket ticket-back"></div><div class="ticket"><span>Partner ticket</span><b>Open</b><i></i><i></i></div></div>
+      <div class="caption"><h3>ITS</h3><p>A ticketing system where EPICS project partners submit issues and track fixes.</p><div class="links"><a href="https://github.com/UTDallasEPICS/i.t.s./pull/54">Ticket submission <span aria-hidden="true">↗</span></a><a href="https://github.com/UTDallasEPICS/i.t.s./pull/67">Ticket tracking <span aria-hidden="true">↗</span></a></div></div>
+    </article>
+    <article class="frame large" data-exposure>
+      <div class="art inbox" aria-hidden="true"><div class="mail"><span>Inbox</span><div><i></i><b>Action required</b></div><div><i></i><b>Meeting</b></div></div></div>
+      <div class="caption"><h3>TagIt</h3><p>A Chrome extension designed to turn busy inboxes into priorities, deadlines, and calendar actions.</p><div class="links"><a href="https://github.com/acm-projects/TagIt">GitHub <span aria-hidden="true">↗</span></a></div></div>
+    </article>
+    <article class="frame large" data-exposure>
+      <div class="art board" aria-hidden="true"><img src="Images/before-zero-board.webp" alt="" loading="lazy" width="1600" height="870"></div>
+      <div class="caption"><h3>Before Zero</h3><p>An outage-response board that ranks households by how soon backup power could run out.</p><div class="links"><a href="https://github.com/SJAryan/HackUTD26">GitHub <span aria-hidden="true">↗</span></a><a href="Images/before-zero-board.webp">Demo board <span aria-hidden="true">↗</span></a></div></div>
+    </article>
+  </div>
+  <div class="grid compact">
+    <article class="frame small" data-exposure>
 
-    <div id="particles-js"></div>
+      <div class="caption"><h3>SmartInbox</h3><p>AI email summaries and prioritization.</p><div class="links"><a href="https://github.com/SJAryan/SmartInbox">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=UMGMeIeAlMA">Demo <span aria-hidden="true">↗</span></a></div></div>
+    </article>
+    <article class="frame small" data-exposure>
 
-    <div class="cursor-dot" data-cursor-dot></div>
-    <div class="cursor-outline" data-cursor-outline></div>
+      <div class="caption"><h3>Toyota Car Agent</h3><p>A conversational car-shopping assistant.</p><div class="links"><a href="https://github.com/SJAryan/HackUTDToyota1">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.youtube.com/watch?v=ag7AZBtVaE0">Demo <span aria-hidden="true">↗</span></a></div></div>
+    </article>
+    <article class="frame small" data-exposure>
 
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#home" class="logo">ARYAN<span>.DEV</span></a>
-            <ul class="nav-links">
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#certifications" class="nav-link">Certifications</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+      <div class="caption"><h3>Accommodations Tracker</h3><p>Student accommodations, organized locally.</p><div class="links"><a href="https://github.com/SJAryan/accommodationsTracker">GitHub <span aria-hidden="true">↗</span></a></div></div>
+    </article>
+    <article class="frame small" data-exposure>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1 class="glitch" data-text="Aryan Sanoj Raj">Aryan Sanoj Raj</h1>
-            <p class="subtitle"> <span class="highlight">Software and AI Engineer</span></p>
-            <!-- <p class="hero-desc">Building intelligent systems and solutions.</p> -->
-            <!-- <br> -->
-            <div class="hero-btns">
-                <a href="#projects" class="btn primary-btn">View Projects</a>
-                <a href="#about" class="btn secondary-btn">About Me</a>
-            </div>
-        </div>
-    </section>
+      <div class="caption"><h3>Java Calculator</h3><p>A graphical calculator built in Java.</p></div>
+    </article>
+    <article class="frame small" data-exposure>
 
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About <span class="accent">Me</span></h2>
-            <div class="about-grid">
-                <div class="about-img-wrapper">
-                    <div class="profile-placeholder">
-                        <span class="initials">ASR</span>
-                        <div class="scan-line"></div>
-                    </div>
-                    <div class="img-border"></div>
-                </div>
-                <div class="about-text">
-                    <p>
-                        I am currently a <strong>Computer Science Undergraduate at the University of Texas at Dallas</strong>. 
-                    </p>
-                    <p>
-                        I am passionate about Full Stack Development and Artificial Intelligence. From building AI-powered Chrome 
-                        extensions to fine-tuning LLMs for hackathons, I love learning new technologies like GCP, OpenAI API, and React 
-                        to build tools that combine utility, design, and intelligence.
-                    </p>
-                    <div class="stats-row">
-                        <div class="stat-item">
-                            <h3>CEO/Founder</h3>
-                            <p>MartixMotors</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3>UTD</h3>
-                            <p>CS Student</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3>5+</h3>
-                            <p>Years Coding</p>
-                        </div>
-                        
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+      <div class="caption"><h3>Game of Life</h3><p>Conway’s cellular automaton in Java.</p></div>
+    </article>
+  </div>
+</section>
+<section class="gallery" id="experience" aria-labelledby="experience-heading">
+  <h2 id="experience-heading">Experience</h2>
+  <div class="grid lead-roles">
+    <article class="frame large role" data-exposure>
 
-    <section id="skills" class="section dark-bg">
-        <div class="container">
-            <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
-            
-            <div class="skills-wrapper glass">
-                <div class="skill-category">
-                    <h3>Languages</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Java</span>
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">C</span>
-                        <span class="skill-tag">C++</span>
-                        <span class="skill-tag">Assembly MIPS</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">HTML</span>
-                        <span class="skill-tag">CSS</span>
-                    </div>
-                </div>
+      <div class="caption"><h3>Development Officer — ACM Outreach</h3><p>ACM UTD</p></div>
+    </article>
+    <article class="frame large role" data-exposure>
 
-                <div class="skill-category">
-                    <h3>Technologies & Cloud</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">GCP</span>
-                        <span class="skill-tag">OCI</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Node.js</span>
-                        <span class="skill-tag">Linux</span>
-                    </div>
-                </div>
-            </div>
+      <div class="caption"><h3>Undergraduate Researcher — SleepGuard</h3><p>ACM UTD</p></div>
+    </article>
+    <article class="frame large role" data-exposure>
 
-        </div>
-    </section>
+      <div class="caption"><h3>Software Engineer — ITS</h3><p>EPICS@UTD</p></div>
+    </article>
+    <article class="frame large role" data-exposure>
 
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title">Experience & <span class="accent">Internships</span></h2>
-            
-            <div class="timeline">
-                <div class="timeline-item glass">
-                    <span class="date">Internship</span>
-                    <h3>Software Engineering Intern</h3>
-                    <h4>For a Better Tomorrow & Illinois Wesleyan University</h4>
-                    <p>
-                        Collaborated with a remote and in-person team to organize the STEAM Olympic Hackathon. 
-                        Developed problem sets, created grading guidelines, and provided technical support to students 
-                        debugging their code during the event.
-                    </p>
-                </div>
+      <div class="caption"><h3>Founding Father &amp; Service and Philanthropy (S&amp;P) Chairman</h3><p>Sigma Alpha Epsilon Fraternity</p></div>
+    </article>
+    <article class="frame large role" data-exposure>
 
-                <div class="timeline-item glass">
-                    <span class="date">Volunteering</span>
-                    <h3>Code Sensei</h3>
-                    <h4>Code Ninjas</h4>
-                    <p>Mentored students aged 7-14 in programming fundamentals, Roblox world development, 3D printing, and introduced AI concepts using Micro:bit and Scratch.</p>
-                </div>
+      <div class="caption"><h3>Full Stack Engineer</h3><p>ACM UTD</p></div>
+    </article>
+  </div>
+  <div class="grid compact">
+    <article class="frame small" data-exposure>
 
-                <div class="timeline-item glass">
-                    <span class="date">Volunteering</span>
-                    <h3>VolunTEEN</h3>
-                    <h4>Frisco Public Library</h4>
-                    <p>Managed the Mayor's Summer Reading Challenge, organized inventory, and assisted library patrons.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+      <div class="caption"><h3>Software Engineering Intern</h3><p>For a Better Tomorrow &amp; Illinois Wesleyan University</p></div>
+    </article>
+    <article class="frame small" data-exposure>
 
-    <section id="certifications" class="section dark-bg">
-        <div class="container">
-            <h2 class="section-title">Professional <span class="accent">Certifications</span></h2>
-            <div class="card-grid">
-                
-                <div class="card glass">
-                    <div class="card-header-icon">
-                        <span class="icon-badge">AI</span>
-                    </div>
-                    <h3>OCI AI Foundations Associate</h3>
-                    <h4 class="cert-issuer">Oracle (2025)</h4>
-                    <p>Validated foundational knowledge of AI, Machine Learning, Deep Learning, and Generative AI (LLMs). Covers prompt engineering and Oracle Cloud Infrastructure AI services.</p>
-                </div>
+      <div class="caption"><h3>Code Sensei</h3><p>Code Ninjas</p></div>
+    </article>
+    <article class="frame small" data-exposure>
 
-                <div class="card glass">
-                    <div class="card-header-icon">
-                        <span class="icon-badge">SEC</span>
-                    </div>
-                    <h3>Technology Specialist in Cybersecurity</h3>
-                    <h4 class="cert-issuer">Certiport</h4>
-                    <p>Industry-recognized certification demonstrating competency in fundamental cybersecurity principles, threat mitigation, and secure network practices.</p>
-                </div>
+      <div class="caption"><h3>VolunTEEN</h3><p>Frisco Public Library</p></div>
+    </article>
+  </div>
+</section>
+<section class="gallery" id="certifications" aria-labelledby="certifications-heading">
+  <h2 id="certifications-heading">Certifications</h2>
+  <div class="grid compact">
+    <article class="frame small" data-exposure>
 
-                <div class="card glass">
-                    <div class="card-header-icon">
-                        <span class="icon-badge">CS</span>
-                    </div>
-                    <h3>Computer Science Principles</h3>
-                    <h4 class="cert-issuer">YouScience (2025)</h4>
-                    <p>Certified competency in algorithms, programming languages, data processing protocols, and understanding the societal and economic impacts of computing innovations.</p>
-                </div>
+      <div class="caption"><h3>OCI AI Foundations Associate</h3><p>Oracle · 2025</p></div>
+    </article>
+    <article class="frame small" data-exposure>
 
-            </div>
-        </div>
-    </section>
+      <div class="caption"><h3>Technology Specialist in Cybersecurity</h3><p>Certiport</p></div>
+    </article>
+    <article class="frame small" data-exposure>
 
-    <section id="projects" class="section">
-        <div class="container">
-            <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
-            
-            <div class="featured-project glass">
-                <div class="featured-content">
-                    <div class="project-header">
-                        <span class="badge">ISM Research Project</span>
-                        <h3>SmartInbox</h3>
-                    </div>
-                    <p class="project-tech">Python | GCP | OpenAI API | Gmail API | OAuth2</p>
-                    <p>
-                        An AI-powered Chrome extension that summarizes emails to prioritize what matters. 
-                        I built the backend using Python and hosted it on a Google Cloud VM. 
-                        The system uses OAuth2 for secure login and the OpenAI GPT API for Natural Language Understanding.
-                    </p>
-                    <p class="mentor-note">
-                        <em>Mentored by Mr. Viju Kothuvatiparambil (CEO, Mindmax Software). Spent 60+ hours on research, cloud deployment, and SSH implementation.</em>
-                    </p>
-                    <div class="project-links">
-                        <a href="https://github.com/SJAryan/SmartInbox" target="_blank" class="btn-sm">GitHub</a>
-                            <a href="https://www.youtube.com/watch?v=UMGMeIeAlMA" target="_blank" class="btn-sm secondary">View Demo</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="featured-project glass">
-                <div class="featured-content">
-                    <div class="project-header">
-                        <span class="badge">HackUTD 2025 (Toyota Challenge)</span>
-                        <h3>Toyota Car Agent (TCA)</h3>
-                    </div>
-                    <p class="project-tech">Fine-tuned GPT-4o-mini | Firecrawl | Flask | JSONL</p>
-                    <p>
-                        An AI assistant that helps users find cars based on vague inputs like "I want a fast car." 
-                        We scraped Toyota's site using Firecrawl, cleaned data into a JSONL dataset, and 
-                        <strong>fine-tuned a GPT-4o-mini model</strong> to become an expert on financing and leasing.
-                    </p>
-                    <div class="project-links">
-                        <a href="https://github.com/SJAryan/HackUTDToyota1" target="_blank" class="btn-sm">GitHub</a>
-                        <a href="https://www.youtube.com/watch?v=ag7AZBtVaE0" target="_blank" class="btn-sm secondary">Demo Video</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-grid">
-                <div class="project-card">
-                    <div class="p-info">
-                        <h3>Accommodations Tracker</h3>
-                        <p class="tech-stack">HTML, CSS, JS, LocalStorage</p>
-                        <p>A web tool for high school teachers to track student accommodations securely using the browser's persistent local storage.</p>
-                        <a href="https://github.com/SJAryan/accommodationsTracker" target="_blank" class="link-text">View on GitHub &rarr;</a>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="p-info">
-                        <h3>Java Calculator</h3>
-                        <p class="tech-stack">Java, StdDraw</p>
-                        <p>A graphical calculator handling basic arithmetic operations, built to understand GUI principles in Java.</p>
-                        <!-- <a href="#" class="link-text">View Code &rarr;</a> -->
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="p-info">
-                        <h3>Game of Life</h3>
-                        <p class="tech-stack">Java</p>
-                        <p>A simulation of John Horton Conway’s Game of Life, exploring cellular automation and algorithmic logic.</p>
-                        <!-- <a href="#" class="link-text">View Code &rarr;</a> -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer id="contact">
-        <div class="footer-content">
-            <h3>Let's Connect</h3>
-            <p>Open to internships and collaborations.</p>
-            <div class="socials">
-                <a href="https://www.linkedin.com/in/aryan-sr/" target="_blank">LinkedIn</a>
-                <a href="https://github.com/SJAryan" target="_blank">GitHub</a>
-                <a href="mailto:Aryan.sanojraj@gmail.com">Email</a>
-            </div>
-            <p class="copyright">&copy; 2026 Aryan Sanoj Raj. Built with Code & Curiosity.</p>
-        </div>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="script.js"></script>
+      <div class="caption"><h3>Computer Science Principles</h3><p>YouScience · 2025</p></div>
+    </article>
+  </div>
+</section>
+</main>
+<footer id="contact"><div class="connect"><div class="portrait"><img src="Images/aryan-campus-800.webp" alt="Aryan Sanoj Raj outdoors on campus" width="800" height="529"><img class="viola" src="Images/pressed-viola.png" alt="" width="275" height="346"></div><div><h2>Let’s connect.</h2><p>Open to internships and collaborations.</p><div class="social"><a href="mailto:Aryan.sanojraj@gmail.com">Email <span aria-hidden="true">↗</span></a><a href="https://github.com/SJAryan">GitHub <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/aryan-sr/">LinkedIn <span aria-hidden="true">↗</span></a></div></div></div></footer>
 </body>
 </html>
