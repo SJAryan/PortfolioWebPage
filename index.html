@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Aryan Sanoj Raj’s software projects, research and experience at UT Dallas.">
   <title>Aryan Sanoj Raj · Portfolio</title>
+  <link rel="preload" as="image" href="Images/monet-water-lilies.webp" fetchpriority="high">
+  <script src="opening.js"></script>
   <link rel="stylesheet" href="style.css">
   <script src="Script.js" defer></script>
 </head>
@@ -16,11 +18,12 @@
   <canvas id="water-canvas"></canvas>
 </div>
 <div class="custom-cursor" aria-hidden="true"><span class="cursor-ring"></span><span class="cursor-dot"></span></div>
+<button class="opening-skip" type="button" hidden>Skip intro <span aria-hidden="true">Esc</span></button>
 <a class="skip" href="#projects">Skip to projects</a>
 <header><nav aria-label="Main navigation"><a class="wordmark" href="#home">ASR<span></span></a><div class="nav-links"><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Connect</a></div></nav></header>
 <main>
 <section class="landing" id="home" aria-labelledby="name">
-  <div class="painting"><div class="light" aria-hidden="true"></div><div class="intro"><h1 id="name">Aryan <em>Sanoj Raj</em></h1><p>CS student at UT Dallas.<br>Software Engineer.</p><a class="jump" href="#projects">View projects <span aria-hidden="true">↓</span></a></div></div>
+  <div class="painting"><div class="light" aria-hidden="true"></div><div class="opening-flare" aria-hidden="true"></div><div class="intro"><h1 id="name">Aryan <em>Sanoj Raj</em></h1><p>CS student at UT Dallas.<br>Software Engineer.</p><a class="jump" href="#projects">View projects <span aria-hidden="true">↓</span></a></div></div>
   <div class="film-edge"><span>Claude Monet · Water Lilies, 1906</span><button type="button" id="effects" hidden aria-pressed="false">Pause effects</button></div>
 </section>
 <section class="gallery" id="projects" aria-labelledby="projects-heading">
